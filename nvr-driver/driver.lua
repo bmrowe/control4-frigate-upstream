@@ -64,10 +64,10 @@ local PERSIST_LAST_INSTALL = "last_install_attempt"
 
 -- Current release tag for this driver build. Bumped per release alongside <version>.
 -- Used as the comparison baseline for the update checker.
-local DRIVER_RELEASE  = "v1.0.1"
+local DRIVER_RELEASE  = "v1001"
 
 -- GitHub repo for auto-update checks
-local UPDATE_REPO     = "mattstein111/control4-frigate"
+local UPDATE_REPO     = "bmrowe/control4-frigate-upstream"  -- our fork, so only our own releases are offered
 
 -- Persistence keys
 local PERSIST_CAMERAS = "managed_cameras"
