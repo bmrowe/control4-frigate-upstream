@@ -6,7 +6,7 @@
   <model>Frigate Camera (go2rtc)</model>
   <created>2026-03-31</created>
   <modified>2026-08-14</modified>
-  <version>46</version>
+  <version>48</version>
 
   <capabilities>
     <modes>SNAPSHOT,MJPEG,H264</modes>
@@ -576,6 +576,11 @@
       <id>29</id>
       <name>Recording Disabled</name>
       <description>Recording was disabled on this camera.</description>
+    </event>
+    <event>
+      <id>30</id>
+      <name>Classification Changed</name>
+      <description>A Frigate state classification model on this camera reported a new state. The model's variable holds the state.</description>
     </event>
   </events>
 </devicedata>
